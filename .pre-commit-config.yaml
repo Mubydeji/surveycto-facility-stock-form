@@ -1,0 +1,17 @@
+# Install once: pip install pre-commit && pre-commit install --hook-type pre-commit --hook-type pre-push
+repos:
+  - repo: local
+    hooks:
+      - id: gitleaks-staged
+        name: gitleaks (staged changes)
+        entry: gitleaks protect --staged --redact --config .gitleaks.toml
+        language: system
+        pass_filenames: false
+        stages: [pre-commit]
+      - id: check-authors
+        name: no AI tool named as author
+        entry: scripts/check_authors.sh
+        language: system
+        pass_filenames: false
+        always_run: true
+        stages: [pre-push]

@@ -1,0 +1,13 @@
+facility_id_key,facility_name,lga,facility_type,al_prev,rdt_prev,oxy_prev,ors_prev,zinc_prev
+1001,Demo facility 01,Kubau,Primary health centre,0,60,0,25,90
+1002,Demo facility 02,Jema'a,Health clinic,150,150,25,0,0
+1003,Demo facility 03,Chikun,Dispensary,0,40,0,150,0
+1004,Demo facility 04,Kaduna North,Primary health centre,150,60,25,90,40
+1005,Demo facility 05,Makarfi,Health clinic,60,60,90,0,60
+1006,Demo facility 06,Kaduna South,Dispensary,0,40,40,150,12
+1007,Demo facility 07,Kubau,Primary health centre,40,0,60,60,150
+1008,Demo facility 08,Jema'a,Health clinic,90,0,90,150,0
+1009,Demo facility 09,Chikun,Dispensary,90,150,90,40,90
+1010,Demo facility 10,Kaduna North,Primary health centre,150,0,25,12,0
+1011,Demo facility 11,Makarfi,Health clinic,0,90,150,12,150
+1012,Demo facility 12,Kaduna South,Dispensary,25,0,150,150,40
