@@ -1,6 +1,6 @@
-# SurveyCTO facility stock check (sample form)
+# Stock check form for clinics (sample)
 
-A small SurveyCTO form for a health facility stock check, with skip logic, preloaded facility data and two languages (English and Hausa). Built by Mubarak Adedeji. All data in this repo is made up.
+A small SurveyCTO phone form for checking medicine stock in a clinic. It skips questions that do not apply, fills in facility details from a file, and works in English and Hausa. Built by Mubarak Adedeji. All data in this repo is made up.
 
 ![CI](https://github.com/Mubydeji/surveycto-facility-stock-form/actions/workflows/ci.yml/badge.svg)
 
